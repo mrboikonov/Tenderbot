@@ -4526,6 +4526,28 @@
     "title": "№32888.  конкурс на  поставку  офисной мебели (Лот № 1) и компьютерной техники (Лот № 2)",
     "url": "https://www.tenders.kg/Announcements_view.php?editid1=32888"
   },
+  "https://www.tenders.kg/Announcements_view.php?editid1=32912": {
+    "deadline": "21.12.2026",
+    "deadline_date": "2026-12-21",
+    "first_seen": "2026-12-02T09:40:35.312303+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=32912",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№32912. ПОВТОРНЫЙ ТЕНДЕР: [KG-2026-11] Услуги по проектированию и авторскому надзору за строительством комплекса по переработке сельскохозяйственной продукции",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=32912"
+  },
+  "https://www.tenders.kg/Announcements_view.php?editid1=32915": {
+    "deadline": "09.12.2026",
+    "deadline_date": "2026-12-09",
+    "first_seen": "2026-12-02T09:40:35.312303+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=32915",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№32915. ЗАО «Межбанковский Процессинговый Центр» проводит конкурс методом неограниченного участия для приобретения газовых котлов и электрического котла, а также всех комплектующих для реализации теплого пункта согласно проекту с установкой",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=32915"
+  },
   "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=596386490": {
     "customer": "\"Мэрия города Шопокова\"",
     "deadline": "22.09.2026 14:00",
@@ -5305,5 +5327,17 @@
     "status": "Активен",
     "title": "Приобретение оборудования и камеры видеонаблюдения с установкой для сш №5 г.Токмок",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=629509527"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=630176438": {
+    "customer": "Учреждение - \"Мады айыл окмоту\"",
+    "deadline": "07.12.2026 16:34",
+    "deadline_date": "2026-12-07",
+    "first_seen": "2026-12-02T09:40:35.312303+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=630176438",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Подготовка проектно-сметной документации (ПСД) су Мады",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=630176438"
   }
 }
