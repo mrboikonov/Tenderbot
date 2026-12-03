@@ -3206,6 +3206,18 @@
     "title": "Приобретение оргтехники для ОАО \"АБанк\"",
     "url": "https://procurement.kg/tenders/1171177"
   },
+  "https://procurement.kg/tenders/1172132": {
+    "deadline": "08.12.2026",
+    "deadline_date": "2026-12-08",
+    "first_seen": "2026-12-03T03:23:13.512731+00:00",
+    "id": "https://procurement.kg/tenders/1172132",
+    "notified": true,
+    "published": "03.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Услуги по техническому обслуживанию и ремонту компьютерной и оргтехники, заправке картриджей .",
+    "url": "https://procurement.kg/tenders/1172132"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -5339,5 +5351,17 @@
     "status": "Активен",
     "title": "Подготовка проектно-сметной документации (ПСД) су Мады",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=630176438"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=630238410": {
+    "customer": "Учреждение \"Командование Внутренних войск Министерства внутренних дел Кыргызской Республики\"",
+    "deadline": "08.12.2026 10:00",
+    "deadline_date": "2026-12-08",
+    "first_seen": "2026-12-03T03:23:13.512731+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=630238410",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Приобретение услуги по ремонту и техническом обслуживанию оргтехники",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=630238410"
   }
 }
