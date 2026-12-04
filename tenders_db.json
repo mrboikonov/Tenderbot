@@ -3218,6 +3218,66 @@
     "title": "Услуги по техническому обслуживанию и ремонту компьютерной и оргтехники, заправке картриджей .",
     "url": "https://procurement.kg/tenders/1172132"
   },
+  "https://procurement.kg/tenders/1172632": {
+    "deadline": "09.12.2026",
+    "deadline_date": "2026-12-09",
+    "first_seen": "2026-12-04T03:44:18.795555+00:00",
+    "id": "https://procurement.kg/tenders/1172632",
+    "notified": true,
+    "published": "03.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Приобретения проектора и комплектующих для библиотеки с.Ак-Добо",
+    "url": "https://procurement.kg/tenders/1172632"
+  },
+  "https://procurement.kg/tenders/1172633": {
+    "deadline": "09.12.2026",
+    "deadline_date": "2026-12-09",
+    "first_seen": "2026-12-04T03:44:18.795555+00:00",
+    "id": "https://procurement.kg/tenders/1172633",
+    "notified": true,
+    "published": "03.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Приобретение оборудование и мебели",
+    "url": "https://procurement.kg/tenders/1172633"
+  },
+  "https://procurement.kg/tenders/1172636": {
+    "deadline": "09.12.2026",
+    "deadline_date": "2026-12-09",
+    "first_seen": "2026-12-04T03:44:18.795555+00:00",
+    "id": "https://procurement.kg/tenders/1172636",
+    "notified": true,
+    "published": "04.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Услуги сметчика",
+    "url": "https://procurement.kg/tenders/1172636"
+  },
+  "https://procurement.kg/tenders/1172637": {
+    "deadline": "09.12.2026",
+    "deadline_date": "2026-12-09",
+    "first_seen": "2026-12-04T03:44:18.795555+00:00",
+    "id": "https://procurement.kg/tenders/1172637",
+    "notified": true,
+    "published": "04.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Услуги сметчика",
+    "url": "https://procurement.kg/tenders/1172637"
+  },
+  "https://procurement.kg/tenders/1172641": {
+    "deadline": "09.12.2026",
+    "deadline_date": "2026-12-09",
+    "first_seen": "2026-12-04T03:44:18.795555+00:00",
+    "id": "https://procurement.kg/tenders/1172641",
+    "notified": true,
+    "published": "04.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Приобретение мотороллера по проекту Фонда развития Ысык-Атинского района совместно с Нурманбет айыл окмоту",
+    "url": "https://procurement.kg/tenders/1172641"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -4559,6 +4619,17 @@
     "status": "Активен",
     "title": "№32915. ЗАО «Межбанковский Процессинговый Центр» проводит конкурс методом неограниченного участия для приобретения газовых котлов и электрического котла, а также всех комплектующих для реализации теплого пункта согласно проекту с установкой",
     "url": "https://www.tenders.kg/Announcements_view.php?editid1=32915"
+  },
+  "https://www.tenders.kg/Announcements_view.php?editid1=32929": {
+    "deadline": "10.12.2026",
+    "deadline_date": "2026-12-10",
+    "first_seen": "2026-12-04T03:44:18.795555+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=32929",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№32929. RFQ EpiC:021/26 Закупка профессиональных бухгалтерских услуг для проекта EpiC в Кыргызстане",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=32929"
   },
   "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=596386490": {
     "customer": "\"Мэрия города Шопокова\"",
