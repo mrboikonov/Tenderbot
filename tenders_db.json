@@ -3278,6 +3278,42 @@
     "title": "Приобретение мотороллера по проекту Фонда развития Ысык-Атинского района совместно с Нурманбет айыл окмоту",
     "url": "https://procurement.kg/tenders/1172641"
   },
+  "https://procurement.kg/tenders/1173133": {
+    "deadline": "07.12.2026",
+    "deadline_date": "2026-12-07",
+    "first_seen": "2026-12-04T14:00:04.335962+00:00",
+    "id": "https://procurement.kg/tenders/1173133",
+    "notified": true,
+    "published": "04.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Приобретение поливомоечной машины и трактора с навесным оборудованием.",
+    "url": "https://procurement.kg/tenders/1173133"
+  },
+  "https://procurement.kg/tenders/1173138": {
+    "deadline": "09.12.2026",
+    "deadline_date": "2026-12-09",
+    "first_seen": "2026-12-04T14:00:04.335962+00:00",
+    "id": "https://procurement.kg/tenders/1173138",
+    "notified": true,
+    "published": "04.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Изготовление проектной сметный документации (ПСД) на Строительство  крытого мини-футбольного поля для  айыл окмот Ынтымакского айылного аймака",
+    "url": "https://procurement.kg/tenders/1173138"
+  },
+  "https://procurement.kg/tenders/1173150": {
+    "deadline": "10.12.2026",
+    "deadline_date": "2026-12-10",
+    "first_seen": "2026-12-04T14:00:04.335962+00:00",
+    "id": "https://procurement.kg/tenders/1173150",
+    "notified": true,
+    "published": "04.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Разработка проектно-сметной документации на строительства перехода водопроводной сети через реку Чаткал в с.Кайын-Суу уч. Кара-Терек.",
+    "url": "https://procurement.kg/tenders/1173150"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -4631,6 +4667,17 @@
     "title": "№32929. RFQ EpiC:021/26 Закупка профессиональных бухгалтерских услуг для проекта EpiC в Кыргызстане",
     "url": "https://www.tenders.kg/Announcements_view.php?editid1=32929"
   },
+  "https://www.tenders.kg/Announcements_view.php?editid1=32942": {
+    "deadline": "09.12.2026",
+    "deadline_date": "2026-12-09",
+    "first_seen": "2026-12-04T14:00:04.335962+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=32942",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№32942. Приобретение оргтехники",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=32942"
+  },
   "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=596386490": {
     "customer": "\"Мэрия города Шопокова\"",
     "deadline": "22.09.2026 14:00",
@@ -5434,5 +5481,17 @@
     "status": "Активен",
     "title": "Приобретение услуги по ремонту и техническом обслуживанию оргтехники",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=630238410"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=631388583": {
+    "customer": "Учреждение \"Айыл окмот Ынтымакского айылного аймака\"",
+    "deadline": "09.12.2026 17:01",
+    "deadline_date": "2026-12-09",
+    "first_seen": "2026-12-04T14:00:04.335962+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=631388583",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Изготовление проектной сметный документации (ПСД) на Строительство  крытого мини-футбольного поля для  айыл окмот Ынтымакского айылного аймака",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=631388583"
   }
 }
