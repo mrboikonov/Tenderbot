@@ -3338,6 +3338,18 @@
     "title": "Приобретение офисного оборудования, мебели и канцелярских товаров",
     "url": "https://procurement.kg/tenders/1173184"
   },
+  "https://procurement.kg/tenders/1173818": {
+    "deadline": "11.12.2026",
+    "deadline_date": "2026-12-11",
+    "first_seen": "2026-12-08T03:18:25.361626+00:00",
+    "id": "https://procurement.kg/tenders/1173818",
+    "notified": true,
+    "published": "07.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Приобретения и установка видеонаблюдения для сш.Т.Жамгырчиев с.Уч-Кошкон сыртовая зона более 250км от с.Оргочор",
+    "url": "https://procurement.kg/tenders/1173818"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -4712,6 +4724,17 @@
     "status": "Активен",
     "title": "№32949. Координато проекта",
     "url": "https://www.tenders.kg/Announcements_view.php?editid1=32949"
+  },
+  "https://www.tenders.kg/Announcements_view.php?editid1=32975": {
+    "deadline": "28.12.2026",
+    "deadline_date": "2026-12-28",
+    "first_seen": "2026-12-08T03:18:25.361626+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=32975",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№32975. Закупка профессиональных услуг по проектированию, разработке/адаптации и развертыванию лабораторной информационной системы (LIMS) в Таджикистане",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=32975"
   },
   "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=596386490": {
     "customer": "\"Мэрия города Шопокова\"",
