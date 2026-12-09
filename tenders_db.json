@@ -4806,6 +4806,17 @@
     "title": "№33012. Ассистент проекта",
     "url": "https://www.tenders.kg/Announcements_view.php?editid1=33012"
   },
+  "https://www.tenders.kg/Announcements_view.php?editid1=33021": {
+    "deadline": "16.12.2026",
+    "deadline_date": "2026-12-16",
+    "first_seen": "2026-12-09T14:00:04.104972+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=33021",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№33021. ЗАО «Межбанковский Процессинговый Центр» проводит конкурс методом неограниченного участия для приобретения газовых котлов и электрического котла, а также всех комплектующих для реализации теплого пункта согласно проекту с установкой (повторно)",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=33021"
+  },
   "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=596386490": {
     "customer": "\"Мэрия города Шопокова\"",
     "deadline": "22.09.2026 14:00",
@@ -5645,5 +5656,17 @@
     "status": "Активен",
     "title": "Проектирование строительства и реконструкции воздушных электрических сетей 0,4кВ для энергоснабжения бытовых и прочих потребителей в населенных пунктах айыльного аймака Кыжыр Аке",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=632507972"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=634034607": {
+    "customer": "Центр семейной медицины г.Талас",
+    "deadline": "15.12.2026 09:00",
+    "deadline_date": "2026-12-15",
+    "first_seen": "2026-12-09T14:00:04.104972+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=634034607",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Медицинское оборудование и мебель (повтор 3060)",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=634034607"
   }
 }
