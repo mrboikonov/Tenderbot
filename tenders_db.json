@@ -3362,6 +3362,30 @@
     "title": "Приобретение офисной мебели и оргтехники для нужд Ала-Букинского районного отдела образования",
     "url": "https://procurement.kg/tenders/1173846"
   },
+  "https://procurement.kg/tenders/1174485": {
+    "deadline": "14.12.2026",
+    "deadline_date": "2026-12-14",
+    "first_seen": "2026-12-09T03:17:47.996660+00:00",
+    "id": "https://procurement.kg/tenders/1174485",
+    "notified": true,
+    "published": "09.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Услуги сметчика, по оставлению сметного расчета по семи объектам в \"Кен-Кол\" айыл окмоту.",
+    "url": "https://procurement.kg/tenders/1174485"
+  },
+  "https://procurement.kg/tenders/1174486": {
+    "deadline": "14.12.2026",
+    "deadline_date": "2026-12-14",
+    "first_seen": "2026-12-09T03:17:47.996660+00:00",
+    "id": "https://procurement.kg/tenders/1174486",
+    "notified": true,
+    "published": "09.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Услуга сметчика. Подготовка сметного расчета на завершающий этап строительных работ, столовой школы с.Нылды.",
+    "url": "https://procurement.kg/tenders/1174486"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -4748,6 +4772,28 @@
     "title": "№32975. Закупка профессиональных услуг по проектированию, разработке/адаптации и развертыванию лабораторной информационной системы (LIMS) в Таджикистане",
     "url": "https://www.tenders.kg/Announcements_view.php?editid1=32975"
   },
+  "https://www.tenders.kg/Announcements_view.php?editid1=33011": {
+    "deadline": "21.12.2026",
+    "deadline_date": "2026-12-21",
+    "first_seen": "2026-12-09T03:17:47.996660+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=33011",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№33011. Координатора по логистике проекта",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=33011"
+  },
+  "https://www.tenders.kg/Announcements_view.php?editid1=33012": {
+    "deadline": "21.12.2026",
+    "deadline_date": "2026-12-21",
+    "first_seen": "2026-12-09T03:17:47.996660+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=33012",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№33012. Ассистент проекта",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=33012"
+  },
   "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=596386490": {
     "customer": "\"Мэрия города Шопокова\"",
     "deadline": "22.09.2026 14:00",
@@ -5575,5 +5621,17 @@
     "status": "Активен",
     "title": "Услуга по разработке проектно-сметной документации (ПСД) по ремонту мостовых сооружений по проекту «Капитальный ремонт а/д Кировка—ст.Маймак ч/з с.Аманбаева (Чынгыз ааламы) протяжённостью 16,93 км» и Аманбаева—Кок—Сай, (Чынгыз ааламы) протяжённостью 9,63",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=631448141"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=632507972": {
+    "customer": "Учреждение  Айыл окмоту айылного аймака Кыдыр-Аке",
+    "deadline": "14.12.2026 09:15",
+    "deadline_date": "2026-12-14",
+    "first_seen": "2026-12-09T03:17:47.996660+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=632507972",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Проектирование строительства и реконструкции воздушных электрических сетей 0,4кВ для энергоснабжения бытовых и прочих потребителей в населенных пунктах айыльного аймака Кыжыр Аке",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=632507972"
   }
 }
