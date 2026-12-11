@@ -3422,6 +3422,18 @@
     "title": "Закупка оборудования и услуг по установке системы видеонаблюдения для местных судов Нарынской области",
     "url": "https://procurement.kg/tenders/1175174"
   },
+  "https://procurement.kg/tenders/1176185": {
+    "deadline": "17.12.2026",
+    "deadline_date": "2026-12-17",
+    "first_seen": "2026-12-11T14:00:04.406437+00:00",
+    "id": "https://procurement.kg/tenders/1176185",
+    "notified": true,
+    "published": "11.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Найм компании для проведения Аудита проекта AFoCO/045/2024",
+    "url": "https://procurement.kg/tenders/1176185"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -4840,6 +4852,39 @@
     "status": "Активен",
     "title": "№33021. ЗАО «Межбанковский Процессинговый Центр» проводит конкурс методом неограниченного участия для приобретения газовых котлов и электрического котла, а также всех комплектующих для реализации теплого пункта согласно проекту с установкой (повторно)",
     "url": "https://www.tenders.kg/Announcements_view.php?editid1=33021"
+  },
+  "https://www.tenders.kg/Announcements_view.php?editid1=33056": {
+    "deadline": "16.12.2026",
+    "deadline_date": "2026-12-16",
+    "first_seen": "2026-12-11T14:00:04.406437+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=33056",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№33056. Приобретение мебели",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=33056"
+  },
+  "https://www.tenders.kg/Announcements_view.php?editid1=33058": {
+    "deadline": "17.12.2026",
+    "deadline_date": "2026-12-17",
+    "first_seen": "2026-12-11T14:00:04.406437+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=33058",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№33058. RFQ EpiC:021/26 Закупка профессиональных бухгалтерских услуг для проекта EpiC в Кыргызстане",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=33058"
+  },
+  "https://www.tenders.kg/Announcements_view.php?editid1=33062": {
+    "deadline": "18.12.2026",
+    "deadline_date": "2026-12-18",
+    "first_seen": "2026-12-11T14:00:04.406437+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=33062",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№33062. Приобретение офисной и лабораторной мебели",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=33062"
   },
   "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=596386490": {
     "customer": "\"Мэрия города Шопокова\"",
