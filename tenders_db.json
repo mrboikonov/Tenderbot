@@ -5737,5 +5737,17 @@
     "status": "Активен",
     "title": "Медицинское оборудование и мебель (повтор 3060)",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=634034607"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=636614983": {
+    "customer": "Мэрия города Балыкчы",
+    "deadline": "17.12.2026 10:00",
+    "deadline_date": "2026-12-17",
+    "first_seen": "2026-12-14T04:00:04.822514+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=636614983",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "(ПОВТОР) Разработка рабочий сметной документации на строительство селе отводного канала протяженностью 1600 м для отведения селевых вод в районе дачного участка «Боз-Бармак» жилмассива Таш-Сарай г. Балыкчы",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=636614983"
   }
 }
