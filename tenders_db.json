@@ -3434,6 +3434,54 @@
     "title": "Найм компании для проведения Аудита проекта AFoCO/045/2024",
     "url": "https://procurement.kg/tenders/1176185"
   },
+  "https://procurement.kg/tenders/1176984": {
+    "deadline": "18.12.2026",
+    "deadline_date": "2026-12-18",
+    "first_seen": "2026-12-15T04:49:04.327201+00:00",
+    "id": "https://procurement.kg/tenders/1176984",
+    "notified": true,
+    "published": "15.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Услуги по составлению сметы и специалиста по инжиниринговым услугам (повтор 0545)",
+    "url": "https://procurement.kg/tenders/1176984"
+  },
+  "https://procurement.kg/tenders/1176991": {
+    "deadline": "18.12.2026",
+    "deadline_date": "2026-12-18",
+    "first_seen": "2026-12-15T04:49:04.327201+00:00",
+    "id": "https://procurement.kg/tenders/1176991",
+    "notified": true,
+    "published": "15.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Разработка проектно-сметной документации для школ по Иссык-Кульской области",
+    "url": "https://procurement.kg/tenders/1176991"
+  },
+  "https://procurement.kg/tenders/1176992": {
+    "deadline": "18.12.2026",
+    "deadline_date": "2026-12-18",
+    "first_seen": "2026-12-15T04:49:04.327201+00:00",
+    "id": "https://procurement.kg/tenders/1176992",
+    "notified": true,
+    "published": "15.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Услуги по разработке проектно-сметной документации на строительство селепропускного канала в селе Тамчы Иссык-Кульского района Иссык-Кульской области",
+    "url": "https://procurement.kg/tenders/1176992"
+  },
+  "https://procurement.kg/tenders/1176993": {
+    "deadline": "18.12.2026",
+    "deadline_date": "2026-12-18",
+    "first_seen": "2026-12-15T04:49:04.327201+00:00",
+    "id": "https://procurement.kg/tenders/1176993",
+    "notified": true,
+    "published": "15.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Покупка камеры видеонаблюдения с установкой",
+    "url": "https://procurement.kg/tenders/1176993"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -5749,5 +5797,17 @@
     "status": "Активен",
     "title": "(ПОВТОР) Разработка рабочий сметной документации на строительство селе отводного канала протяженностью 1600 м для отведения селевых вод в районе дачного участка «Боз-Бармак» жилмассива Таш-Сарай г. Балыкчы",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=636614983"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637443052": {
+    "customer": "\"Айыл окмот Датка айылного аймака\"",
+    "deadline": "18.12.2026 12:00",
+    "deadline_date": "2026-12-18",
+    "first_seen": "2026-12-15T04:49:04.327201+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637443052",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Ремонт и восстановление системы видеонаблюдения проекта «Безопасный город»   уч.Фуркат айыл окмоту Датка",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637443052"
   }
 }
