@@ -4934,6 +4934,39 @@
     "title": "№33062. Приобретение офисной и лабораторной мебели",
     "url": "https://www.tenders.kg/Announcements_view.php?editid1=33062"
   },
+  "https://www.tenders.kg/Announcements_view.php?editid1=33130": {
+    "deadline": "21.12.2026",
+    "deadline_date": "2026-12-21",
+    "first_seen": "2026-12-16T04:00:28.279738+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=33130",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№33130. Приобретение оргтехники",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=33130"
+  },
+  "https://www.tenders.kg/Announcements_view.php?editid1=33132": {
+    "deadline": "21.12.2026",
+    "deadline_date": "2026-12-21",
+    "first_seen": "2026-12-16T04:00:28.279738+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=33132",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№33132. ОБЪЯВЛЕНИЕ ОБ ОТКРЫТОМ ЗАПРОСЕ ПРЕДЛОЖЕНИЙ на поставку офисной мебели- повторно",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=33132"
+  },
+  "https://www.tenders.kg/Announcements_view.php?editid1=33135": {
+    "deadline": "21.12.2026",
+    "deadline_date": "2026-12-21",
+    "first_seen": "2026-12-16T04:00:28.279738+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=33135",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№33135. Закупка многофункциональной учебной мебели для самостоятельной и групповой работы студентов КГМА.",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=33135"
+  },
   "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=596386490": {
     "customer": "\"Мэрия города Шопокова\"",
     "deadline": "22.09.2026 14:00",
@@ -5809,5 +5842,17 @@
     "status": "Активен",
     "title": "Ремонт и восстановление системы видеонаблюдения проекта «Безопасный город»   уч.Фуркат айыл окмоту Датка",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637443052"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637904462": {
+    "customer": "Учреждение \"Айыл окмот Т.Кулатовского айылного аймака\"",
+    "deadline": "21.12.2026 10:00",
+    "deadline_date": "2026-12-21",
+    "first_seen": "2026-12-16T04:00:28.279738+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637904462",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Ынтымак жана Ничке-Суу айылдарындагы Арзыбай мин башы, Калык Назар жана Абдилла кочолоруно КТПлардын рабочий проектисин жасоо",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637904462"
   }
 }
