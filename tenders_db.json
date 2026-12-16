@@ -3482,6 +3482,18 @@
     "title": "Покупка камеры видеонаблюдения с установкой",
     "url": "https://procurement.kg/tenders/1176993"
   },
+  "https://procurement.kg/tenders/1178095": {
+    "deadline": "21.12.2026",
+    "deadline_date": "2026-12-21",
+    "first_seen": "2026-12-16T14:00:04.837042+00:00",
+    "id": "https://procurement.kg/tenders/1178095",
+    "notified": true,
+    "published": "16.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Проектно сметной документации  строительство нового 4-х агрегетного насосного станция Шопокова Камбар-Ата 2",
+    "url": "https://procurement.kg/tenders/1178095"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -5842,6 +5854,18 @@
     "status": "Активен",
     "title": "Ремонт и восстановление системы видеонаблюдения проекта «Безопасный город»   уч.Фуркат айыл окмоту Датка",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637443052"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637853711": {
+    "customer": "Государственное учреждение \"Клиническая больница\" при Управлении делами Президента Кыргызской Республики",
+    "deadline": "21.12.2026 18:54",
+    "deadline_date": "2026-12-21",
+    "first_seen": "2026-12-16T14:00:04.837042+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637853711",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Приобретение оргтехники и оборудование для проведения сетевых канал (повторно)",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637853711"
   },
   "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637904462": {
     "customer": "Учреждение \"Айыл окмот Т.Кулатовского айылного аймака\"",
