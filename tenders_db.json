@@ -3494,6 +3494,54 @@
     "title": "Проектно сметной документации  строительство нового 4-х агрегетного насосного станция Шопокова Камбар-Ата 2",
     "url": "https://procurement.kg/tenders/1178095"
   },
+  "https://procurement.kg/tenders/1178606": {
+    "deadline": "23.12.2026",
+    "deadline_date": "2026-12-23",
+    "first_seen": "2026-12-17T14:00:04.975779+00:00",
+    "id": "https://procurement.kg/tenders/1178606",
+    "notified": true,
+    "published": "17.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Ремонт и техническое обслуживание оргтехники",
+    "url": "https://procurement.kg/tenders/1178606"
+  },
+  "https://procurement.kg/tenders/1178607": {
+    "deadline": "22.12.2026",
+    "deadline_date": "2026-12-22",
+    "first_seen": "2026-12-17T14:00:04.975779+00:00",
+    "id": "https://procurement.kg/tenders/1178607",
+    "notified": true,
+    "published": "17.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Родничок-Кан”балдар бакчасынын ашканасын жана балдар ойноочу аянтчаларды капиталдык ремонттон өткөрүү долбоорунун сметасына кирбей калган жумуштарды аткаруу",
+    "url": "https://procurement.kg/tenders/1178607"
+  },
+  "https://procurement.kg/tenders/1178609": {
+    "deadline": "23.12.2026",
+    "deadline_date": "2026-12-23",
+    "first_seen": "2026-12-17T14:00:04.975779+00:00",
+    "id": "https://procurement.kg/tenders/1178609",
+    "notified": true,
+    "published": "17.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Расходные материалы к оргтехнике",
+    "url": "https://procurement.kg/tenders/1178609"
+  },
+  "https://procurement.kg/tenders/1178657": {
+    "deadline": "23.12.2026",
+    "deadline_date": "2026-12-23",
+    "first_seen": "2026-12-17T14:00:04.975779+00:00",
+    "id": "https://procurement.kg/tenders/1178657",
+    "notified": true,
+    "published": "17.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Услуги по изготовлению, оформлению и установке декоративных конструкций, дизайнерской мебели и элементов оформления телевизионной студии",
+    "url": "https://procurement.kg/tenders/1178657"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -5878,5 +5926,29 @@
     "status": "Активен",
     "title": "Ынтымак жана Ничке-Суу айылдарындагы Арзыбай мин башы, Калык Назар жана Абдилла кочолоруно КТПлардын рабочий проектисин жасоо",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=637904462"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=639194031": {
+    "customer": "Учреждение \"Айыл окмот Молдо Ниязского айылного аймака\"",
+    "deadline": "22.12.2026 17:59",
+    "deadline_date": "2026-12-22",
+    "first_seen": "2026-12-17T14:00:04.975779+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=639194031",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Родничок-Кан”балдар бакчасынын ашканасын жана балдар ойноочу аянтчаларды капиталдык ремонттон өткөрүү долбоорунун сметасына кирбей калган жумуштарды аткаруу",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=639194031"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=639242006": {
+    "customer": "Учреждение -Департамент муниципальной собственности при мэрии города Таш-Кумыр",
+    "deadline": "23.12.2026 09:00",
+    "deadline_date": "2026-12-23",
+    "first_seen": "2026-12-17T14:00:04.975779+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=639242006",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Подготовка проекты и сметы на строительство Спорт комплекс и Амбулатория т/у Кызыл-Жар 12 г Таш-Кумыр.",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=639242006"
   }
 }
