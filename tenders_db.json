@@ -3542,6 +3542,54 @@
     "title": "Услуги по изготовлению, оформлению и установке декоративных конструкций, дизайнерской мебели и элементов оформления телевизионной студии",
     "url": "https://procurement.kg/tenders/1178657"
   },
+  "https://procurement.kg/tenders/1178716": {
+    "deadline": "23.12.2026",
+    "deadline_date": "2026-12-23",
+    "first_seen": "2026-12-18T04:40:51.734607+00:00",
+    "id": "https://procurement.kg/tenders/1178716",
+    "notified": true,
+    "published": "18.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Приобретение коммунального снегоуборочного отвала для трактора МТЗ-82. (повторно)",
+    "url": "https://procurement.kg/tenders/1178716"
+  },
+  "https://procurement.kg/tenders/1178721": {
+    "deadline": "23.12.2026",
+    "deadline_date": "2026-12-23",
+    "first_seen": "2026-12-18T04:40:51.734607+00:00",
+    "id": "https://procurement.kg/tenders/1178721",
+    "notified": true,
+    "published": "18.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Приобретение кухонного, электрического оборудования, мебели и хозяйственно-бытового инвентаря для нужд учреждения",
+    "url": "https://procurement.kg/tenders/1178721"
+  },
+  "https://procurement.kg/tenders/1178736": {
+    "deadline": "23.12.2026",
+    "deadline_date": "2026-12-23",
+    "first_seen": "2026-12-18T04:40:51.734607+00:00",
+    "id": "https://procurement.kg/tenders/1178736",
+    "notified": true,
+    "published": "18.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Изготовление эскизного проекта для трансформации скважин в селах ВЛКСМ, Кызыл-Мээнет, Алим-Тобо, Беш-Мойнок, Каратай и Лангар с/у Манас.",
+    "url": "https://procurement.kg/tenders/1178736"
+  },
+  "https://procurement.kg/tenders/1178744": {
+    "deadline": "23.12.2026",
+    "deadline_date": "2026-12-23",
+    "first_seen": "2026-12-18T04:40:51.734607+00:00",
+    "id": "https://procurement.kg/tenders/1178744",
+    "notified": true,
+    "published": "18.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Приобретение услуг в обслуживания оргтехники для нужд мэрии города Каракол.",
+    "url": "https://procurement.kg/tenders/1178744"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -5950,5 +5998,17 @@
     "status": "Активен",
     "title": "Подготовка проекты и сметы на строительство Спорт комплекс и Амбулатория т/у Кызыл-Жар 12 г Таш-Кумыр.",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=639242006"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=639535438": {
+    "customer": "Учреждение Айыл окмот Манас айылного аймака",
+    "deadline": "23.12.2026 10:00",
+    "deadline_date": "2026-12-23",
+    "first_seen": "2026-12-18T04:40:51.734607+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=639535438",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Изготовление эскизного проекта для трансформации скважин в селах ВЛКСМ, Кызыл-Мээнет, Алим-Тобо, Беш-Мойнок, Каратай и Лангар с/у Манас.",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=639535438"
   }
 }
