@@ -3590,6 +3590,30 @@
     "title": "Приобретение услуг в обслуживания оргтехники для нужд мэрии города Каракол.",
     "url": "https://procurement.kg/tenders/1178744"
   },
+  "https://procurement.kg/tenders/1179782": {
+    "deadline": "25.12.2026",
+    "deadline_date": "2026-12-25",
+    "first_seen": "2026-12-21T14:00:15.868162+00:00",
+    "id": "https://procurement.kg/tenders/1179782",
+    "notified": true,
+    "published": "21.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Приобретение услуг по разработке проектно-сметной документации (ПСД) и осуществлению технического надзора",
+    "url": "https://procurement.kg/tenders/1179782"
+  },
+  "https://procurement.kg/tenders/1179806": {
+    "deadline": "24.12.2026",
+    "deadline_date": "2026-12-24",
+    "first_seen": "2026-12-21T14:00:15.868162+00:00",
+    "id": "https://procurement.kg/tenders/1179806",
+    "notified": true,
+    "published": "21.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Услуги на Разработку проектно-сметной документации по объекту: «Строительство селезащитной дамбы на правом берегу реки Араван-Сай, участок Маданият а/а Достук» Араванского района Ошской области (L=1300 м).",
+    "url": "https://procurement.kg/tenders/1179806"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -5074,6 +5098,17 @@
     "status": "Активен",
     "title": "№33135. Закупка многофункциональной учебной мебели для самостоятельной и групповой работы студентов КГМА.",
     "url": "https://www.tenders.kg/Announcements_view.php?editid1=33135"
+  },
+  "https://www.tenders.kg/Announcements_view.php?editid1=33206": {
+    "deadline": "31.12.2026",
+    "deadline_date": "2026-12-31",
+    "first_seen": "2026-12-21T14:00:15.868162+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=33206",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№33206. Координатор проекта",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=33206"
   },
   "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=596386490": {
     "customer": "\"Мэрия города Шопокова\"",
