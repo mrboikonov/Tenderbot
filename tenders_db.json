@@ -3638,6 +3638,42 @@
     "title": "На выполнение проектных работ по разделам АПС, АТП и ВК",
     "url": "https://procurement.kg/tenders/1179868"
   },
+  "https://procurement.kg/tenders/1180324": {
+    "deadline": "31.12.2026",
+    "deadline_date": "2026-12-31",
+    "first_seen": "2026-12-23T05:17:55.087948+00:00",
+    "id": "https://procurement.kg/tenders/1180324",
+    "notified": true,
+    "published": "23.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Приобретение услуг по разработке проектно-сметной документации РВС-700 м3 (цены указаны с учетом всех налогов, в том числе НДС)(повторно)",
+    "url": "https://procurement.kg/tenders/1180324"
+  },
+  "https://procurement.kg/tenders/1180327": {
+    "deadline": "28.12.2026",
+    "deadline_date": "2026-12-28",
+    "first_seen": "2026-12-23T05:17:55.087948+00:00",
+    "id": "https://procurement.kg/tenders/1180327",
+    "notified": true,
+    "published": "23.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Подготовка проектно-сметной документации по устройству асфальтобетонного покрытия улиц Бабур, Б.Бакытова, Алымбек Датка 1, 2, 3, и Памирский тракт, общей протяженностью 4400 метров в селе Таштак айыльного аймака Датка Кара-Суйского района",
+    "url": "https://procurement.kg/tenders/1180327"
+  },
+  "https://procurement.kg/tenders/1180336": {
+    "deadline": "28.12.2026",
+    "deadline_date": "2026-12-28",
+    "first_seen": "2026-12-23T05:17:55.087948+00:00",
+    "id": "https://procurement.kg/tenders/1180336",
+    "notified": true,
+    "published": "23.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Закуп музыкальной аппаратуры,мебели для ОСШ и отопительной системы для ДОО г.Орловка",
+    "url": "https://procurement.kg/tenders/1180336"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -6069,5 +6105,17 @@
     "status": "Активен",
     "title": "Изготовление эскизного проекта для трансформации скважин в селах ВЛКСМ, Кызыл-Мээнет, Алим-Тобо, Беш-Мойнок, Каратай и Лангар с/у Манас.",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=639535438"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=642033043": {
+    "customer": "Центр семейной медицины г.Талас",
+    "deadline": "28.12.2026 10:32",
+    "deadline_date": "2026-12-28",
+    "first_seen": "2026-12-23T05:17:55.087948+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=642033043",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Ремонт и техническое обслуживание оргтехники (повтор 2105)",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=642033043"
   }
 }
