@@ -3698,6 +3698,18 @@
     "title": "Ош шаарынын С.Бекбалаев көчөлөрүн оңдоп-түзөөдөн өткөрүү үчүн долбоордук-сметалык иш кагаздарын иштеп чыгуу",
     "url": "https://procurement.kg/tenders/1180591"
   },
+  "https://procurement.kg/tenders/1180608": {
+    "deadline": "29.12.2026",
+    "deadline_date": "2026-12-29",
+    "first_seen": "2026-12-24T04:00:03.851224+00:00",
+    "id": "https://procurement.kg/tenders/1180608",
+    "notified": true,
+    "published": "23.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Н. Исанов атындагы айыл өкмөтүнө караштуу айылдардагы курулуш жана капиталдык оңдоо иштерине 2026-жылга сметалык документтерди түзүү кызматын сатып алуу.",
+    "url": "https://procurement.kg/tenders/1180608"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -5194,6 +5206,17 @@
     "title": "№33206. Координатор проекта",
     "url": "https://www.tenders.kg/Announcements_view.php?editid1=33206"
   },
+  "https://www.tenders.kg/Announcements_view.php?editid1=33243": {
+    "deadline": "29.12.2026",
+    "deadline_date": "2026-12-29",
+    "first_seen": "2026-12-24T04:00:03.851224+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=33243",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№33243. Приобретение швейных материалов, тканей и фурнитуры для изготовления опытных образцов моделей современной кыргызской одежды функционального назначения в рамках реализации проекта «Наследие и развитие кыргызской одежды функционального назначения»",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=33243"
+  },
   "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=596386490": {
     "customer": "\"Мэрия города Шопокова\"",
     "deadline": "22.09.2026 14:00",
@@ -6141,5 +6164,17 @@
     "status": "Активен",
     "title": "Ремонт и техническое обслуживание оргтехники (повтор 2105)",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=642033043"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=642543518": {
+    "customer": "Иссык-Кульское областное Управление капитального строительства Департамента жилищно-гражданского строительства при Министерстве строительства, архитектуры и жилищно-коммунального хозяйства Кыргызской Республики»",
+    "deadline": "29.12.2026 10:00",
+    "deadline_date": "2026-12-29",
+    "first_seen": "2026-12-24T04:00:03.851224+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=642543518",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Разработка проектно-сметной документации для больниц по Иссык-Кульской области",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=642543518"
   }
 }
