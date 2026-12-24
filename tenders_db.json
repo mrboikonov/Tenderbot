@@ -3710,6 +3710,18 @@
     "title": "Н. Исанов атындагы айыл өкмөтүнө караштуу айылдардагы курулуш жана капиталдык оңдоо иштерине 2026-жылга сметалык документтерди түзүү кызматын сатып алуу.",
     "url": "https://procurement.kg/tenders/1180608"
   },
+  "https://procurement.kg/tenders/1180810": {
+    "deadline": "30.12.2026",
+    "deadline_date": "2026-12-30",
+    "first_seen": "2026-12-24T14:00:04.578703+00:00",
+    "id": "https://procurement.kg/tenders/1180810",
+    "notified": true,
+    "published": "24.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Закупка услуг по разработке проектно-сметной документации, включая выполнение инженерно-геологических изысканий и топографической съёмки, по объекту: Строительство учебного центра и спортивного комплекса  на территории Академии МВД Кыргызской Республики",
+    "url": "https://procurement.kg/tenders/1180810"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -5217,6 +5229,17 @@
     "title": "№33243. Приобретение швейных материалов, тканей и фурнитуры для изготовления опытных образцов моделей современной кыргызской одежды функционального назначения в рамках реализации проекта «Наследие и развитие кыргызской одежды функционального назначения»",
     "url": "https://www.tenders.kg/Announcements_view.php?editid1=33243"
   },
+  "https://www.tenders.kg/Announcements_view.php?editid1=33256": {
+    "deadline": "15.01.2027",
+    "deadline_date": "2027-01-15",
+    "first_seen": "2026-12-24T14:00:04.578703+00:00",
+    "id": "https://www.tenders.kg/Announcements_view.php?editid1=33256",
+    "notified": true,
+    "source": "tenders.kg",
+    "status": "Активен",
+    "title": "№33256. ДИРЕКТОР ОТДЕЛА РЕАЛИЗАЦИИ СЕЛЬСКОХОЗЯЙСТВЕННЫХ ПРОЕКТОВ (ОРСП) / DIRECTOR OF THE AGRICULTURAL PROJECTS IMPLEMENTATION UNIT (APIU)",
+    "url": "https://www.tenders.kg/Announcements_view.php?editid1=33256"
+  },
   "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=596386490": {
     "customer": "\"Мэрия города Шопокова\"",
     "deadline": "22.09.2026 14:00",
@@ -6176,5 +6199,17 @@
     "status": "Активен",
     "title": "Разработка проектно-сметной документации для больниц по Иссык-Кульской области",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=642543518"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=642774302": {
+    "customer": "Учр.Объединенная дирекция строящихся предприятий Министерства внутренних дел Кыргызской Республики",
+    "deadline": "30.12.2026 09:00",
+    "deadline_date": "2026-12-30",
+    "first_seen": "2026-12-24T14:00:04.578703+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=642774302",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Закупка услуг по разработке проектно-сметной документации, включая выполнение инженерно-геологических изысканий и топографической съёмки, по объекту: Строительство учебного центра и спортивного комплекса  на территории Академии МВД Кыргызской Республики",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=642774302"
   }
 }
