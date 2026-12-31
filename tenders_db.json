@@ -3818,6 +3818,30 @@
     "title": "Услуги по изготовлению, оформлению и установке декоративных конструкций, дизайнерской мебели и элементов оформления телевизионной студии",
     "url": "https://procurement.kg/tenders/1181157"
   },
+  "https://procurement.kg/tenders/1181184": {
+    "deadline": "12.01.2027",
+    "deadline_date": "2027-01-12",
+    "first_seen": "2026-12-31T04:01:56.685095+00:00",
+    "id": "https://procurement.kg/tenders/1181184",
+    "notified": true,
+    "published": "30.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Подготовка проектно-сметной документации (ПСД)с Каарман с Жоош су Мады",
+    "url": "https://procurement.kg/tenders/1181184"
+  },
+  "https://procurement.kg/tenders/1181193": {
+    "deadline": "12.01.2027",
+    "deadline_date": "2027-01-12",
+    "first_seen": "2026-12-31T04:01:56.685095+00:00",
+    "id": "https://procurement.kg/tenders/1181193",
+    "notified": true,
+    "published": "30.12.2026",
+    "source": "procurement.kg",
+    "status": "Активен",
+    "title": "Куршаб айыл өкмөтүнүн административдик мекемесинин артына  Гараж, кательный , ажааткана жана жашылдандыруу көрктөндүрүу үчүн проекттик сметалык долбоор (ПСД) иштеп чыгуу",
+    "url": "https://procurement.kg/tenders/1181193"
+  },
   "https://www.aris.kg/tenders/view/2291": {
     "deadline": "18.08.2025 18:00:00",
     "deadline_date": "2025-08-18",
@@ -6343,5 +6367,29 @@
     "status": "Активен",
     "title": "Поставка и монтаж оборудования для системы видеонаблюдения и локальной вычислительной сети, поставка и внедрение системы учёта рабочего времени для  Кочкор-Ата ЦОВП  и его подразделений",
     "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=643255778"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=644972406": {
+    "customer": "Учреждение - \"Мады айыл окмоту\"",
+    "deadline": "12.01.2027 15:35",
+    "deadline_date": "2027-01-12",
+    "first_seen": "2026-12-31T04:01:56.685095+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=644972406",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Подготовка проектно-сметной документации (ПСД)с Каарман с Жоош су Мады",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=644972406"
+  },
+  "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=644996722": {
+    "customer": "Сельский округ \"Куршаб\"",
+    "deadline": "12.01.2027 16:30",
+    "deadline_date": "2027-01-12",
+    "first_seen": "2026-12-31T04:01:56.685095+00:00",
+    "id": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=644996722",
+    "notified": true,
+    "source": "zakupki.gov.kg",
+    "status": "Активен",
+    "title": "Куршаб айыл өкмөтүнүн административдик мекемесинин артына  Гараж, кательный , ажааткана жана жашылдандыруу көрктөндүрүу үчүн проекттик сметалык долбоор (ПСД) иштеп чыгуу",
+    "url": "https://zakupki.gov.kg/popp/view/order/view.xhtml?id=644996722"
   }
 }
